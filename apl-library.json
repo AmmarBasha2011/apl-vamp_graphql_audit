@@ -1,0 +1,20 @@
+{
+  "name": "vamp_graphql_audit",
+  "package": "vamp-graphql-audit",
+  "version": "1.0.0",
+  "title": "مكتبة vamp_graphql_audit للغة APL",
+  "description": "مكتبة vamp_graphql_audit للغة APL. كلمات عربية للغة APL تلف حزمة vamp_graphql_audit.",
+  "entry": "vamp_graphql_audit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vamp-graphql-audit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vamp_graphql_audit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vamp_graphql_audit"
+}
